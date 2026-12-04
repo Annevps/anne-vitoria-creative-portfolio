@@ -16,4 +16,4 @@
 - [ ] Elevar o Painel ADM com visão geral, organização de tarefas e relacionamento com contatos
 - [ ] Revisar textos comerciais e apresentação visual para uma imagem mais profissional e verdadeira
 - [ ] Validar rotas, painel, acesso e responsividade no navegador
-- [x] Gerar pacote completo atualizado em HTML, CSS e JS (`portfolio-anne-html-css-js-v2.zip`) com espaço dedicado no `config.js` para URL e chave do banco, painel ADM completo e animações; incluir códigos editáveis e instruções de publicação, sem novas mudanças no site aprovado
+- [ ] Gerar pacote completo atualizado em HTML, CSS e JS (`portfolio-anne-html-css-js-v2.zip`) com espaço dedicado no `config.js` para URL e chave do banco, painel ADM completo e animações
