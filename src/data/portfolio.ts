@@ -1,5 +1,3 @@
-import annePortrait from "@/assets/anne-vitoria-retrato.png.asset.json";
-
 export const PROFILE = {
   name: "Anne Vitória",
   fullName: "Anne Vitória Pereira da Silva",
@@ -10,7 +8,7 @@ export const PROFILE = {
   whatsappDigits: "5533998414684",
   email: "annevitoriaps10@gmail.com",
   githubUrl: "https://github.com/Annevps",
-  portrait: annePortrait.url,
+  portrait: "/fotos/anne-vitoria.jpg",
   instagramUrl: "https://www.instagram.com/anne.vitoriaps/",
 } as const;
 
@@ -25,24 +23,6 @@ export const HERO_HIGHLIGHTS = [
   { value: "100%", label: "responsivo em celular e desktop" },
   { value: "Full Stack", label: "do banco de dados à interface" },
   { value: "Remoto", label: "atendimento para todo o Brasil" },
-] as const;
-
-export const TECH_MARQUEE = [
-  "TypeScript",
-  "React",
-  "Node.js",
-  "JavaScript",
-  "HTML5",
-  "CSS3",
-  "Tailwind CSS",
-  "Python",
-  "MySQL",
-  "PostgreSQL",
-  "APIs REST",
-  "UI/UX Design",
-  "SEO Técnico",
-  "Git & GitHub",
-  "Framer Motion",
 ] as const;
 
 export interface ServiceItem {
