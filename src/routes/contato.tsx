@@ -1,5 +1,5 @@
 import { createFileRoute } from "@tanstack/react-router";
-import { Check, Copy, Github, Globe, Mail, MessageCircle, Send } from "lucide-react";
+import { Check, Copy, Github, Globe, Instagram, Mail, MessageCircle, Send } from "lucide-react";
 import { useState, type FormEvent } from "react";
 import { toast } from "sonner";
 import { Reveal } from "@/components/MotionPrimitives";
@@ -167,6 +167,23 @@ function ContatoPage() {
               {copiedEmail ? <Check className="h-4 w-4 text-primary" /> : <Copy className="h-4 w-4" />}
             </button>
           </div>
+
+          <a
+            href={PROFILE.instagramUrl}
+            target="_blank"
+            rel="noreferrer"
+            className="editorial-card flex items-center gap-4 rounded-2xl p-5"
+          >
+            <span className="inline-flex h-11 w-11 items-center justify-center rounded-xl bg-secondary text-primary">
+              <Instagram className="h-5 w-5" />
+            </span>
+            <div>
+              <p className="font-mono text-xs text-muted-foreground">Instagram</p>
+              <p className="mt-0.5 font-display text-base font-bold text-foreground">
+                @anne.vitoriaps
+              </p>
+            </div>
+          </a>
 
           <a
             href={PROFILE.githubUrl}

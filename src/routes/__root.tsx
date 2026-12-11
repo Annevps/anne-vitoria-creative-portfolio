@@ -109,7 +109,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
         rel: "stylesheet",
         href: appCss,
       },
-      { rel: "icon", href: "/favicon.ico", type: "image/x-icon" },
+      { rel: "icon", href: "/favicon.png", type: "image/png" },
     ],
   }),
   shellComponent: RootShell,
@@ -126,7 +126,7 @@ function RootShell({ children }: { children: ReactNode }) {
     alternateName: PROFILE.name,
     jobTitle: PROFILE.role,
     email: `mailto:${PROFILE.email}`,
-    sameAs: [PROFILE.githubUrl],
+    sameAs: [PROFILE.githubUrl, PROFILE.instagramUrl],
     areaServed: "Brasil",
   };
 

@@ -4,6 +4,7 @@ import { AnimatePresence, motion } from "framer-motion";
 import {
   ArrowUpRight,
   Github,
+  Instagram,
   LockKeyhole,
   Mail,
   Menu,
@@ -12,6 +13,7 @@ import {
   X,
 } from "lucide-react";
 import { useEffect, useState, type ReactNode } from "react";
+import { BrandLogo } from "@/components/BrandLogo";
 import { PROFILE, whatsappHref } from "@/data/portfolio";
 import { fetchPortfolioProjects } from "@/lib/remoteProjects";
 
@@ -19,7 +21,7 @@ const NAV_LINKS = [
   { to: "/" as const, label: "Início", hint: "Página principal" },
   { to: "/habilidades" as const, label: "Habilidades", hint: "Stack técnica e processo" },
   { to: "/projetos" as const, label: "Projetos", hint: "Portfólio interativo" },
-  { to: "/sobre" as const, label: "Sobre", hint: "Trajetória e valores" },
+  { to: "/sobre" as const, label: "Quem sou eu", hint: "História, estudos e objetivos" },
   { to: "/contato" as const, label: "Contato", hint: "WhatsApp, e-mail e orçamento" },
 ];
 
@@ -70,6 +72,10 @@ export function SiteLayout({ children }: { children: ReactNode }) {
       project.stack.some((tech) => tech.toLowerCase().includes(normalized)),
   );
 
+  if (pathname === "/login" || pathname === "/dashboard") {
+    return <>{children}</>;
+  }
+
   return (
     <div className="relative flex min-h-screen flex-col bg-background text-foreground">
       <header className="glass-nav sticky top-0 z-40 w-full">
@@ -79,9 +85,7 @@ export function SiteLayout({ children }: { children: ReactNode }) {
             aria-label={`${PROFILE.name} — página inicial`}
             className="inline-flex items-center gap-3 transition-transform hover:scale-[1.02]"
           >
-            <span className="av-brand-mark inline-flex h-10 w-10 items-center justify-center rounded-xl font-display text-sm font-bold tracking-tight">
-              AV
-            </span>
+            <BrandLogo />
             <span className="font-display text-base font-bold tracking-tight text-hero-foreground">
               {PROFILE.name}
             </span>
@@ -208,9 +212,7 @@ export function SiteLayout({ children }: { children: ReactNode }) {
           <div className="grid gap-10 md:grid-cols-4">
             <div className="md:col-span-2">
               <Link to="/" className="inline-flex items-center gap-3">
-                <span className="av-brand-mark inline-flex h-10 w-10 items-center justify-center rounded-xl font-display text-sm font-bold">
-                  AV
-                </span>
+                <BrandLogo />
                 <span className="font-display text-lg font-bold text-hero-foreground">
                   {PROFILE.name}
                 </span>
@@ -261,6 +263,17 @@ export function SiteLayout({ children }: { children: ReactNode }) {
                   >
                     <Mail className="h-4 w-4 text-cyan-glow" />
                     {PROFILE.email}
+                  </a>
+                </li>
+                <li>
+                  <a
+                    href={PROFILE.instagramUrl}
+                    target="_blank"
+                    rel="noreferrer"
+                    className="inline-flex items-center gap-2 transition-colors hover:text-hero-foreground"
+                  >
+                    <Instagram className="h-4 w-4 text-cyan-glow" />
+                    @anne.vitoriaps
                   </a>
                 </li>
                 <li>

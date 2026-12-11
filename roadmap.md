@@ -9,6 +9,10 @@
 - [x] Remover "+15 projetos", projetos fictícios e "Compromisso do planejamento ao suporte"
 - [x] Adicionar seção "Meus Artigos" com os 5 artigos originais e animações ricas
 - [x] Adicionar botão flutuante animado do WhatsApp (33) 99841-4684 em todo o site
+- [ ] Substituir o retrato da página inicial pela foto enviada por Anne, com iluminação de fundo
+- [ ] Adicionar a logo enviada por Anne à identidade do site e ao acesso administrativo
+- [ ] Adicionar o Instagram https://www.instagram.com/anne.vitoriaps/ aos canais de contato
+- [ ] Entregar os códigos atualizados em HTML, CSS e JS antes de encerrar
 - [ ] Refazer o acesso pelo cadeado com a tela dividida da referência enviada, responsiva e sem navegação pública
 - [ ] Adicionar três referências reais da programação na página inicial
 - [ ] Renomear “Sobre” para “Quem sou eu” e usar a biografia pessoal fornecida por Anne

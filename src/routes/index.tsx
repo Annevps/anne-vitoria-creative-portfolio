@@ -12,6 +12,7 @@ import {
 } from "lucide-react";
 import { useState } from "react";
 import { CodeShowcase } from "@/components/CodeShowcase";
+import { ProgrammerReferences } from "@/components/ProgrammerReferences";
 import {
   Reveal,
   StaggerGroup,
@@ -143,10 +144,12 @@ function HomePage() {
               className="relative mx-auto w-full max-w-sm lg:col-span-5 lg:max-w-none"
             >
               <div className="relative rounded-[28px] border border-cyan-glow/35 bg-gradient-to-br from-cyan-glow/20 via-hero-surface/40 to-transparent p-3 shadow-2xl transition-transform duration-500 hover:rotate-0 lg:rotate-2">
+                <div className="absolute inset-10 rounded-full bg-cyan-glow/30 blur-3xl" aria-hidden="true" />
+                <div className="absolute inset-x-8 bottom-16 h-2/3 rounded-full bg-accent/15 blur-2xl" aria-hidden="true" />
                 <img
                   src={PROFILE.portrait}
                   alt={`${PROFILE.name}, ${PROFILE.role}`}
-                  className="aspect-[4/5] w-full rounded-[20px] object-cover object-top"
+                  className="relative z-10 aspect-[4/5] w-full rounded-[20px] object-contain object-bottom drop-shadow-2xl"
                 />
                 <div className="absolute -bottom-4 left-4 right-4 rounded-2xl border border-border bg-card px-4 py-3 text-foreground shadow-xl sm:left-5 sm:right-auto">
                   <p className="font-display text-sm font-bold text-foreground">
@@ -362,6 +365,8 @@ function HomePage() {
           )}
         </div>
       </section>
+
+      <ProgrammerReferences />
 
       {/* MEUS ARTIGOS — 5 conteúdos originais sobre tecnologia */}
       <section id="artigos" className="mx-auto max-w-6xl px-4 py-20 sm:px-6">
