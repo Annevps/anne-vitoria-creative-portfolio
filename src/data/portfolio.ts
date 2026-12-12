@@ -25,6 +25,24 @@ export const HERO_HIGHLIGHTS = [
   { value: "Remoto", label: "atendimento para todo o Brasil" },
 ] as const;
 
+export const TECH_MARQUEE = [
+  "TypeScript",
+  "React",
+  "Node.js",
+  "JavaScript",
+  "HTML5",
+  "CSS3",
+  "Tailwind CSS",
+  "Python",
+  "MySQL",
+  "PostgreSQL",
+  "APIs REST",
+  "UI/UX Design",
+  "SEO Técnico",
+  "Git & GitHub",
+  "Framer Motion",
+] as const;
+
 export interface ServiceItem {
   number: string;
   title: string;
